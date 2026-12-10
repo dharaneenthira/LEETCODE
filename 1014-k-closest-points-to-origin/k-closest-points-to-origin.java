@@ -7,8 +7,8 @@ class Solution {
             int distance=first*first+secound*secound;
             if(heap.size()<k){
                 heap.add(point);
-
-            }else {
+            }
+            else{
                 int[] top=heap.peek();
                 int topd=top[0]*top[0]+top[1]*top[1];
                 if(topd>distance){
@@ -16,12 +16,13 @@ class Solution {
                     heap.add(point);
                 }
             }
+
         }
         int[][] result=new int[k][2];
         for(int i=0;i<k;i++){
             result[i]=heap.poll();
+
         }
         return result;
-
     }
 }
