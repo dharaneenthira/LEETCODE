@@ -14,16 +14,13 @@ class Solution {
             heap.add(word);
             if(heap.size()>k){
                 heap.poll();
+            
             }
         }
-        String[] result=new String[k];
+        String[] res=new String[k];
         for(int i=k-1;i>=0;i--){
-            result[i]=heap.poll();
+            res[i]=heap.poll();
         }
-        
-        return Arrays.asList(result);
-        
-
-        
+        return Arrays.asList(res);
     }
 }
